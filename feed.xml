@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title><![CDATA[mnews2 - Tech News Aggregator]]></title>
+        <description><![CDATA[Cross-platform tech news aggregator identifying trending stories across multiple sources]]></description>
+        <link>https://antrod.github.io/mnews2/</link>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Sat, 05 Dec 2026 14:00:39 GMT</lastBuildDate>
+        <atom:link href="https://antrod.github.io/mnews2/feed.xml" rel="self" type="application/rss+xml"/>
+        <pubDate>Sat, 05 Dec 2026 14:00:39 GMT</pubDate>
+        <language><![CDATA[en]]></language>
+        <ttl>60</ttl>
+        <item>
+            <title><![CDATA[Wax: A User-Friendly Syntax for WebAssembly]]></title>
+            <description><![CDATA[Source: hackernews<br/>Points: 205]]></description>
+            <link>https://tarides.com/blog/2026-11-26-wax/</link>
+            <guid isPermaLink="false">hackernews-40</guid>
+            <category><![CDATA[hackernews]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 05 Dec 2026 14:00:39 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[A US appeals court revives Raw Story and AlterNet's lawsuit that accused OpenAI of unlawfully removing their articles' copyright information]]></title>
+            <description><![CDATA[Source: techmeme]]></description>
+            <link>https://mediagazer.com/#a261204p15</link>
+            <guid isPermaLink="false">techmeme-18</guid>
+            <category><![CDATA[techmeme]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 05 Dec 2026 14:00:37 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[AppleCare+ for Mac gets multiple price hikes, but some plans are getting cheaper]]></title>
+            <description><![CDATA[Source: 9to5mac<br/>Comments: 4]]></description>
+            <link>https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper/</link>
+            <guid isPermaLink="false">9to5mac-60</guid>
+            <category><![CDATA[9to5mac]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 05 Dec 2026 14:00:39 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[I pen plotted secp256k1 (Bitcoin's elliptic curve)]]></title>
+            <description><![CDATA[Source: hackernews<br/>Points: 208]]></description>
+            <link>https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve</link>
+            <guid isPermaLink="false">hackernews-39</guid>
+            <category><![CDATA[hackernews]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 05 Dec 2026 14:00:39 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Sources: Skydance weighs selling Australia's Network Ten, among options including partnerships, closure, or acquiring rival assets; Ten lost $80M in 2025]]></title>
+            <description><![CDATA[Source: techmeme]]></description>
+            <link>https://mediagazer.com/#a261204p18</link>
+            <guid isPermaLink="false">techmeme-17</guid>
+            <category><![CDATA[techmeme]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 05 Dec 2026 14:00:37 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Apple’s HomeView just got a new software update to version 27.2.2]]></title>
+            <description><![CDATA[Source: 9to5mac<br/>Comments: 5]]></description>
+            <link>https://9to5mac.com/2026/12/02/apples-homeview-just-got-a-new-software-update-to-version-27-2-2/</link>
+            <guid isPermaLink="false">9to5mac-59</guid>
+            <category><![CDATA[9to5mac]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 05 Dec 2026 14:00:39 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[California to require businesses to provide customers with human support]]></title>
+            <description><![CDATA[Source: hackernews<br/>Points: 215]]></description>
+            <link>https://calmatters.digitaldemocracy.org/bills/b-29278</link>
+            <guid isPermaLink="false">hackernews-38</guid>
+            <category><![CDATA[hackernews]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 05 Dec 2026 14:00:39 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[President Trump announces in a Truth Social post that Michael Waltz, the US ambassador to the UN, will become White House press secretary on January 1]]></title>
+            <description><![CDATA[Source: techmeme]]></description>
+            <link>https://mediagazer.com/#a261205p1</link>
+            <guid isPermaLink="false">techmeme-16</guid>
+            <category><![CDATA[techmeme]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 05 Dec 2026 14:00:37 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[iPhone Duo repairs slowed by supply shortages of displays and more, per report]]></title>
+            <description><![CDATA[Source: 9to5mac<br/>Comments: 5]]></description>
+            <link>https://9to5mac.com/2026/12/02/iphone-duo-repairs-shortages-cracked-screens/</link>
+            <guid isPermaLink="false">9to5mac-58</guid>
+            <category><![CDATA[9to5mac]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 05 Dec 2026 14:00:39 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[OpenAI's matrix multiplication paper solved a harder problem in computer science]]></title>
+            <description><![CDATA[Source: hackernews<br/>Points: 217]]></description>
+            <link>https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/</link>
+            <guid isPermaLink="false">hackernews-37</guid>
+            <category><![CDATA[hackernews]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 05 Dec 2026 14:00:39 GMT</pubDate>
+        </item>
+    </channel>
+</rss>
