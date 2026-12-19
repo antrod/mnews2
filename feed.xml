@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title><![CDATA[mnews2 - Tech News Aggregator]]></title>
+        <description><![CDATA[Cross-platform tech news aggregator identifying trending stories across multiple sources]]></description>
+        <link>https://antrod.github.io/mnews2/</link>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Sat, 19 Dec 2026 19:31:54 GMT</lastBuildDate>
+        <atom:link href="https://antrod.github.io/mnews2/feed.xml" rel="self" type="application/rss+xml"/>
+        <pubDate>Sat, 19 Dec 2026 19:31:54 GMT</pubDate>
+        <language><![CDATA[en]]></language>
+        <ttl>60</ttl>
+        <item>
+            <title><![CDATA[Gitlab.com now supports post-quantum SSH keys]]></title>
+            <description><![CDATA[Source: hackernews<br/>Points: 264]]></description>
+            <link>https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/</link>
+            <guid isPermaLink="false">hackernews-37</guid>
+            <category><![CDATA[hackernews]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 19 Dec 2026 19:31:54 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Anthropic stock closes up 12.78%, lifting the company's market cap above $2T for the first time, as investors' confidence in the AI trade appears to rebound]]></title>
+            <description><![CDATA[Source: techmeme]]></description>
+            <link>https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html</link>
+            <guid isPermaLink="false">techmeme-20</guid>
+            <category><![CDATA[techmeme]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 19 Dec 2026 19:31:54 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[US teens will soon be limited to two hours a day on Instagram]]></title>
+            <description><![CDATA[Source: 9to5mac<br/>Comments: 6]]></description>
+            <link>https://9to5mac.com/2026/12/16/us-teens-will-soon-be-limited-to-two-hours-a-day-on-instagram/</link>
+            <guid isPermaLink="false">9to5mac-57</guid>
+            <category><![CDATA[9to5mac]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 19 Dec 2026 19:31:54 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Luigi Mangione sentenced to 35 years in prison]]></title>
+            <description><![CDATA[Source: hackernews<br/>Points: 275]]></description>
+            <link>https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/</link>
+            <guid isPermaLink="false">hackernews-36</guid>
+            <category><![CDATA[hackernews]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 19 Dec 2026 19:31:54 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[AI capabilities will keep growing exponentially in 2027 as adoption stays linear; agent swarms become default and open models will still lag by 2-3 quarters]]></title>
+            <description><![CDATA[Source: techmeme]]></description>
+            <link>https://blog.eladgil.com/p/ai-10x-in-2027</link>
+            <guid isPermaLink="false">techmeme-19</guid>
+            <category><![CDATA[techmeme]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 19 Dec 2026 19:31:54 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Apple’s $8.5 billion Micron deal will bring a first to US chip manufacturing]]></title>
+            <description><![CDATA[Source: 9to5mac<br/>Comments: 6]]></description>
+            <link>https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/</link>
+            <guid isPermaLink="false">9to5mac-56</guid>
+            <category><![CDATA[9to5mac]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 19 Dec 2026 19:31:54 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Former employees say OpenAI and Anthropic prioritized winning over safety]]></title>
+            <description><![CDATA[Source: hackernews<br/>Points: 295]]></description>
+            <link>https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety</link>
+            <guid isPermaLink="false">hackernews-35</guid>
+            <category><![CDATA[hackernews]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 19 Dec 2026 19:31:54 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an “AI Chernobyl”]]></title>
+            <description><![CDATA[Source: techmeme]]></description>
+            <link>https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown</link>
+            <guid isPermaLink="false">techmeme-18</guid>
+            <category><![CDATA[techmeme]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 19 Dec 2026 19:31:54 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[iOS 27.3 makes Apple One Premier better than ever]]></title>
+            <description><![CDATA[Source: 9to5mac<br/>Comments: 6]]></description>
+            <link>https://9to5mac.com/2026/12/16/ios-27-3-gives-apple-ones-high-end-tier-a-compelling-upgrade/</link>
+            <guid isPermaLink="false">9to5mac-55</guid>
+            <category><![CDATA[9to5mac]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 19 Dec 2026 19:31:54 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Immich v4.0]]></title>
+            <description><![CDATA[Source: hackernews<br/>Points: 340]]></description>
+            <link>https://immich.app/blog/v4.0.0-release</link>
+            <guid isPermaLink="false">hackernews-34</guid>
+            <category><![CDATA[hackernews]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 19 Dec 2026 19:31:54 GMT</pubDate>
+        </item>
+    </channel>
+</rss>
