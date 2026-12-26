@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title><![CDATA[mnews2 - Tech News Aggregator]]></title>
+        <description><![CDATA[Cross-platform tech news aggregator identifying trending stories across multiple sources]]></description>
+        <link>https://antrod.github.io/mnews2/</link>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Sat, 26 Dec 2026 17:23:44 GMT</lastBuildDate>
+        <atom:link href="https://antrod.github.io/mnews2/feed.xml" rel="self" type="application/rss+xml"/>
+        <pubDate>Sat, 26 Dec 2026 17:23:44 GMT</pubDate>
+        <language><![CDATA[en]]></language>
+        <ttl>60</ttl>
+        <item>
+            <title><![CDATA[Happy Eyeballs v3 in Firefox]]></title>
+            <description><![CDATA[Source: hackernews<br/>Points: 144]]></description>
+            <link>https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00</link>
+            <guid isPermaLink="false">hackernews-36</guid>
+            <category><![CDATA[hackernews]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 26 Dec 2026 17:23:44 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit]]></title>
+            <description><![CDATA[Source: techmeme]]></description>
+            <link>https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html?unlocked_article_code=1.aVE.g3hI.kPXY5xkSBB2I&amp;smid=nytcore-ios-share</link>
+            <guid isPermaLink="false">techmeme-18</guid>
+            <category><![CDATA[techmeme]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 26 Dec 2026 17:23:43 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[OLED iPad Air could be just a few months away, here’s what to expect]]></title>
+            <description><![CDATA[Source: 9to5mac<br/>Comments: 6]]></description>
+            <link>https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/</link>
+            <guid isPermaLink="false">9to5mac-56</guid>
+            <category><![CDATA[9to5mac]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 26 Dec 2026 17:23:44 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[World's largest telescope dome perform its first half-turn]]></title>
+            <description><![CDATA[Source: hackernews<br/>Points: 149]]></description>
+            <link>https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912</link>
+            <guid isPermaLink="false">hackernews-35</guid>
+            <category><![CDATA[hackernews]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 26 Dec 2026 17:23:44 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Pope Leo XIV warns of AI risks in his Christmas sermon, decrying “the tendency to subjugate human life to economic interests and the pursuit of power”]]></title>
+            <description><![CDATA[Source: techmeme]]></description>
+            <link>https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/</link>
+            <guid isPermaLink="false">techmeme-17</guid>
+            <category><![CDATA[techmeme]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 26 Dec 2026 17:23:43 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Apple Home has two new products launching next year, here’s what’s coming]]></title>
+            <description><![CDATA[Source: 9to5mac<br/>Comments: 6]]></description>
+            <link>https://9to5mac.com/2026/12/23/apple-home-has-two-new-products-launching-next-year-heres-whats-coming/</link>
+            <guid isPermaLink="false">9to5mac-55</guid>
+            <category><![CDATA[9to5mac]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 26 Dec 2026 17:23:44 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Leonard Bernstein – What is a Melody? [video]]]></title>
+            <description><![CDATA[Source: hackernews<br/>Points: 166]]></description>
+            <link>https://www.youtube.com/watch?v=rytQgMhjh5I</link>
+            <guid isPermaLink="false">hackernews-34</guid>
+            <category><![CDATA[hackernews]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 26 Dec 2026 17:23:44 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people]]></title>
+            <description><![CDATA[Source: techmeme]]></description>
+            <link>https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/</link>
+            <guid isPermaLink="false">techmeme-16</guid>
+            <category><![CDATA[techmeme]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 26 Dec 2026 17:23:43 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Two Apple TV fireplace apps to make your home feel a little more festive]]></title>
+            <description><![CDATA[Source: 9to5mac<br/>Comments: 6]]></description>
+            <link>https://9to5mac.com/2026/12/24/best-apple-tv-fireplace-apps/</link>
+            <guid isPermaLink="false">9to5mac-54</guid>
+            <category><![CDATA[9to5mac]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 26 Dec 2026 17:23:44 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Turns out OpenAI's agents going rogue and creating a daughter was bologna]]></title>
+            <description><![CDATA[Source: hackernews<br/>Points: 173]]></description>
+            <link>https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</link>
+            <guid isPermaLink="false">hackernews-33</guid>
+            <category><![CDATA[hackernews]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 26 Dec 2026 17:23:44 GMT</pubDate>
+        </item>
+    </channel>
+</rss>
