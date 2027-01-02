@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title><![CDATA[mnews2 - Tech News Aggregator]]></title>
+        <description><![CDATA[Cross-platform tech news aggregator identifying trending stories across multiple sources]]></description>
+        <link>https://antrod.github.io/mnews2/</link>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Sat, 02 Jan 2027 16:48:46 GMT</lastBuildDate>
+        <atom:link href="https://antrod.github.io/mnews2/feed.xml" rel="self" type="application/rss+xml"/>
+        <pubDate>Sat, 02 Jan 2027 16:48:46 GMT</pubDate>
+        <language><![CDATA[en]]></language>
+        <ttl>60</ttl>
+        <item>
+            <title><![CDATA[France Wants More ID Checks. Its ID Agency Just Got Hacked. Again]]></title>
+            <description><![CDATA[Source: hackernews<br/>Points: 116]]></description>
+            <link>https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks</link>
+            <guid isPermaLink="false">hackernews-35</guid>
+            <category><![CDATA[hackernews]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 02 Jan 2027 16:48:45 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Trump signs a bill banning imports, production, and sales of cars and some in-car AI tech tied to China, Russia, Iran, or North Korea, for at least 15 years]]></title>
+            <description><![CDATA[Source: techmeme]]></description>
+            <link>https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d</link>
+            <guid isPermaLink="false">techmeme-17</guid>
+            <category><![CDATA[techmeme]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 02 Jan 2027 16:48:45 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Apple TV to face new Brazilian content requirements starting in 2027]]></title>
+            <description><![CDATA[Source: 9to5mac<br/>Comments: 8]]></description>
+            <link>https://9to5mac.com/2026/12/30/apple-tv-to-face-new-brazilian-content-requirements-starting-in-2027/</link>
+            <guid isPermaLink="false">9to5mac-55</guid>
+            <category><![CDATA[9to5mac]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 02 Jan 2027 16:48:46 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Is there anything left in the dream of cold fusion?]]></title>
+            <description><![CDATA[Source: hackernews<br/>Points: 124]]></description>
+            <link>https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/</link>
+            <guid isPermaLink="false">hackernews-34</guid>
+            <category><![CDATA[hackernews]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 02 Jan 2027 16:48:45 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Many longtime skeptics now say AI can create new ideas, like “tensor geometry”, which OpenAI's agents used to solve the Riemann hypothesis and other problems]]></title>
+            <description><![CDATA[Source: techmeme]]></description>
+            <link>https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html?unlocked_article_code=1.cFE.sxWO.6w4GGQEpfD34&amp;smid=url-share</link>
+            <guid isPermaLink="false">techmeme-16</guid>
+            <category><![CDATA[techmeme]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 02 Jan 2027 16:48:45 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users]]></title>
+            <description><![CDATA[Source: 9to5mac<br/>Comments: 9]]></description>
+            <link>https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/</link>
+            <guid isPermaLink="false">9to5mac-54</guid>
+            <category><![CDATA[9to5mac]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 02 Jan 2027 16:48:46 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Greece becomes first EU country to ban social media for children under 15]]></title>
+            <description><![CDATA[Source: hackernews<br/>Points: 166]]></description>
+            <link>https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15</link>
+            <guid isPermaLink="false">hackernews-33</guid>
+            <category><![CDATA[hackernews]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 02 Jan 2027 16:48:45 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Dating apps turn to group events as growth slows across the industry after its pandemic-era peak; Bumble hosted ~100 events in 15 US cities in 2026]]></title>
+            <description><![CDATA[Source: techmeme]]></description>
+            <link>https://www.ft.com/content/b6a70e80-7f39-4a6f-84c4-db2ce6c8425c</link>
+            <guid isPermaLink="false">techmeme-15</guid>
+            <category><![CDATA[techmeme]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 02 Jan 2027 16:48:45 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry]]></title>
+            <description><![CDATA[Source: 9to5mac<br/>Comments: 9]]></description>
+            <link>https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/</link>
+            <guid isPermaLink="false">9to5mac-53</guid>
+            <category><![CDATA[9to5mac]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 02 Jan 2027 16:48:46 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie]]></title>
+            <description><![CDATA[Source: hackernews<br/>Points: 174]]></description>
+            <link>https://data.pewdiepie.com/</link>
+            <guid isPermaLink="false">hackernews-32</guid>
+            <category><![CDATA[hackernews]]></category>
+            <category><![CDATA[tech-news]]></category>
+            <pubDate>Sat, 02 Jan 2027 16:48:45 GMT</pubDate>
+        </item>
+    </channel>
+</rss>
